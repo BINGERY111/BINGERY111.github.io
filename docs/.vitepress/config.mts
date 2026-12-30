@@ -59,7 +59,7 @@ function buildSidebar() {
 
 export default defineConfig({
   lang: 'zh-CN',
-  title: "BINGERY111's Blog",
+  title: 'BLOG',
   description: '个人技术博客 — PCB 热设计、硬件工程、仿真实践与开发笔记',
   cleanUrls: true,
   lastUpdated: true,
@@ -71,7 +71,7 @@ export default defineConfig({
     lineNumbers: false,
   },
   themeConfig: {
-    siteTitle: "BINGERY111's Blog",
+    siteTitle: 'BLOG',
     nav: [
       { text: '首页', link: '/' },
       { text: '全部笔记', link: '/posts/' },
@@ -80,9 +80,6 @@ export default defineConfig({
     sidebar: {
       '/posts/': buildSidebar(),
     },
-    socialLinks: [
-      { icon: 'github', link: 'https://github.com/BINGERY111' },
-    ],
     search: {
       provider: 'local',
       options: {
@@ -113,8 +110,8 @@ export default defineConfig({
     sidebarMenuLabel: '文章目录',
     returnToTopLabel: '回到顶部',
     footer: {
-      message: '基于 VitePress 与 GitHub Pages 构建 · 记录真实工程实践',
-      copyright: 'Copyright © 2026 BINGERY111',
+      message: '个人技术学习笔记',
+      copyright: 'Copyright © 2026 BLOG',
     },
   },
 })
